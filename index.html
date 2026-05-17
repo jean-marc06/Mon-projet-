@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Mèmes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Générateur de Mèmes</h1>
+
+        <!-- Upload image -->
+        <input type="file" id="imageInput" accept="image/*">
+
+        <!-- Texte haut -->
+        <input type="text" id="topText" placeholder="Texte en haut">
+
+        <!-- Texte bas -->
+        <input type="text" id="bottomText" placeholder="Texte en bas">
+
+        <!-- Canvas -->
+        <canvas id="memeCanvas"></canvas>
+
+        <!-- Boutons -->
+        <div class="buttons">
+
+            <button id="downloadBtn">
+                Télécharger le mème
+            </button>
+
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <div class="share-buttons">
+
+            <button id="facebookBtn">
+                Facebook
+            </button>
+
+            <button id="twitterBtn">
+                Twitter/X
+            </button>
+
+            <button id="whatsappBtn">
+                WhatsApp
+            </button>
+
+            <button id="telegramBtn">
+                Telegram
+            </button>
+
+        </div>
+
+        <!-- Galerie -->
+        <h2>Galerie des mèmes</h2>
+
+        <div id="gallery"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
